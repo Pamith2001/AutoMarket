@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/pur_wallpaper"
+    tools:context=".MainActivity">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:paddingBottom="20dp">
+
+        <TextView
+            android:id="@+id/txt1"
+            android:layout_width="400dp"
+            android:layout_height="500dp"
+            android:layout_marginTop="410dp"
+            android:layout_marginLeft="20dp"
+            android:layout_marginRight="20dp"
+            android:background="@drawable/border"
+            android:text="Welcome to the"
+            android:paddingLeft="20dp"
+            android:paddingTop="30dp"
+            android:textColor="@color/black"
+            android:textSize="38dp"
+            android:textStyle="bold">
+        </TextView>
+
+        <TextView
+            android:id="@+id/txt2"
+            android:layout_width="400dp"
+            android:layout_height="340dp"
+            android:layout_marginTop="470dp"
+            android:layout_marginLeft="20dp"
+            android:layout_marginRight="20dp"
+            android:text="Automarket App!"
+            android:padding="20dp"
+            android:textColor="@color/black"
+            android:textSize="38dp"
+            android:textStyle="bold">
+        </TextView>
+
+        <TextView
+            android:id="@+id/txt3"
+            android:layout_width="390dp"
+            android:layout_height="180dp"
+            android:layout_marginTop="540dp"
+            android:layout_marginLeft="20dp"
+            android:layout_marginRight="20dp"
+            android:text="Discover the easiest way to buy or sell your dream car, hassle-free. With our user-friendly interface and extensive listings, finding the perfect vehicle or connecting with eager buyers has never been simpler."
+            android:padding="20dp"
+            android:textColor="@color/dark_grey"
+            android:textSize="20dp">
+        </TextView>
+
+        <Button
+            android:id="@+id/getstart_btn"
+            android:layout_width="350dp"
+            android:layout_height="70dp"
+            android:layout_marginTop="740dp"
+            android:layout_marginLeft="40dp"
+            android:layout_marginRight="40dp"
+            android:backgroundTint="@color/purple_700"
+            android:text="Get Started"
+            android:textSize="20sp"
+            android:textStyle="bold">
+        </Button>
+
+
+    </RelativeLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

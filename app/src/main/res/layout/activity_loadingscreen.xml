@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".Loadingscreen">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="100dp">
+
+        <ImageView
+            android:id="@+id/image1"
+            android:layout_width="wrap_content"
+            android:layout_height="380dp"
+            android:transitionName="logo_image"
+            android:src="@drawable/blue_bmw">
+        </ImageView>
+
+        <TextView
+            android:id="@+id/automarket"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Automarket"
+            android:textStyle="bold"
+            android:textColor="@color/purple_700"
+            android:textSize="60dp"
+            android:layout_marginTop="420dp"
+            android:layout_centerHorizontal="true"
+            android:transitionName="logo_text"
+            android:fontFamily="@font/pg_regular">
+        </TextView>
+
+        <TextView
+            android:id="@+id/slogo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Buy and sell your Vehicle"
+            android:textColor="@color/dark_grey"
+            android:textSize="25dp"
+            android:layout_marginTop="490dp"
+            android:layout_centerHorizontal="true"
+            android:fontFamily="@font/kanit_light">
+        </TextView>
+
+    </RelativeLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
